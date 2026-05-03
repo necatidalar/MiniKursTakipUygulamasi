@@ -410,7 +410,7 @@ namespace MiniKursTakipUygulamasi
                 AllowUserToDeleteRows = false,
                 SelectionMode = DataGridViewSelectionMode.FullRowSelect,
                 MultiSelect = false,
-                AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.DisplayedCells,
+                AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill,
                 BackgroundColor = Color.White,
                 BorderStyle = BorderStyle.FixedSingle
             };
@@ -1180,6 +1180,11 @@ namespace MiniKursTakipUygulamasi
                 BasariDurumu.Basarisiz => "Başarısız",
                 _ => "Devam Ediyor"
             };
+        }
+
+        private void InitializeComponent()
+        {
+
         }
 
         private void SetStatus(string message)

@@ -81,6 +81,11 @@ namespace MiniKursTakipUygulamasi.Forms
             layout.Controls.Add(control, 1, row);
         }
 
+        private void InitializeComponent()
+        {
+
+        }
+
         private void SaveAndClose()
         {
             if (string.IsNullOrWhiteSpace(txtAd.Text))

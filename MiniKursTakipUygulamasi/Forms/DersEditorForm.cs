@@ -105,6 +105,11 @@ namespace MiniKursTakipUygulamasi.Forms
             txtAciklama.Text = ders.Aciklama;
         }
 
+        private void InitializeComponent()
+        {
+
+        }
+
         private bool SaveValues()
         {
             if (cmbKurs.SelectedItem is not Kurs kurs)
